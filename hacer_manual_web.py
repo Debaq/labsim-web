@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Versión web de los manuales de LabSim, para tmeduca.org/labsim/manual/.
+"""Versión web de los manuales de LabSim, para labsim.tecmedhub.org/manual/.
 
     /usr/bin/python hacer_manual_web.py estudiante|docente [...]
 

@@ -1,6 +1,7 @@
 # labsim-web
 
-Sitio del proyecto LabSim: tmeduca.org/labsim
+Sitio del proyecto LabSim: https://labsim.tecmedhub.org (se publica en la raíz del subdominio).
+El backend sigue en tmeduca.org/labsim/backend.
 
 - `sitio/`: lo que se publica (portada, Conoce más, manuales en línea, FisioAccess).
 - `folleto/`: folleto de dos páginas (`folleto.html` → `labsim-folleto.pdf` con Chromium).
