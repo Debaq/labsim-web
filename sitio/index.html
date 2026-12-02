@@ -90,8 +90,8 @@ nav.menu+.ingresar{margin-left:0}
 .ventana .titulo i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.35)}
 .ventana .titulo span{margin-left:6px;opacity:.9}
 .ventana img{width:100%;height:auto}
-.mosaico{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:16px;align-items:start}
-.mosaico .ventana:first-child{grid-row:span 2;align-self:center}
+.mosaico{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.mosaico .ventana:nth-child(even){transform:translateY(28px)}
 .mosaico .ventana img{aspect-ratio:16/10;object-fit:cover}
 @media (max-width:980px){.portada .rejilla{grid-template-columns:1fr}}
 @media (max-width:640px){.mosaico{display:none}}
@@ -199,6 +199,7 @@ footer a{color:#fff}
         <figure class="ventana"><div class="titulo"><i></i><i></i><i></i><span>LabSim ORL</span></div><img src="img/eoa.webp" width="1600" height="914" alt=""></figure>
         <figure class="ventana"><div class="titulo"><i></i><i></i><i></i><span>FisioAccess</span></div><img src="fisioaccess/img/ecg.webp" width="1600" height="900" alt="" loading="lazy"></figure>
         <figure class="ventana"><div class="titulo"><i></i><i></i><i></i><span>Labyrinthus 3D</span></div><img src="img/labyrinthus.webp" width="1600" height="900" alt="" loading="lazy"></figure>
+        <figure class="ventana"><div class="titulo"><i></i><i></i><i></i><span>trainHIT</span></div><img src="img/trainhit.webp" width="1600" height="1000" alt="" loading="lazy"></figure>
       </div>
     </div>
     <div class="franja">
