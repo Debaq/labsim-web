@@ -68,7 +68,9 @@ nav.menu a:hover{color:var(--acento)}
 nav.menu a.nav-fisio{padding:5px 13px;margin:-5px 0;border-radius:999px;border:1.5px solid var(--acento-2);color:var(--acento)}
 nav.menu a.nav-fisio:hover{background:var(--acento);color:#fff}
 header.barra .boton{padding:9px 16px;font-size:.92rem}
-@media (max-width:1180px){nav.menu a[href="#descargar"],nav.menu a[href="#instituciones"]{display:none}}
+header.barra .ingresar{margin-left:auto}
+nav.menu+.ingresar{margin-left:0}
+@media (max-width:1100px){nav.menu a[href="#atencion"],nav.menu a[href="#estudiantes"]{display:none}}
 @media (max-width:900px){nav.menu{display:none}header.barra .boton{margin-left:auto}}
 
 /* Portada */
@@ -290,17 +292,14 @@ dialog.lupa button{position:fixed;top:16px;right:20px;width:44px;height:44px;bor
     <a class="marca" href="#inicio"><img src="img/icono_app.png" alt="">LabSim</a>
     <nav class="menu" aria-label="Secciones">
       <a href="#atencion">La atención</a>
-      <a href="#conversacion">Pacientes</a>
       <a href="#equipos">Equipos</a>
       <a href="#docentes">Docentes</a>
       <a href="#osce">OSCE</a>
       <a href="#estudiantes">Estudiantes</a>
-      <a href="#instituciones">Instituciones</a>
-      <a href="#descargar">Descargar</a>
       <a href="conoce/">Conoce más</a>
       <a class="nav-fisio" href="fisioaccess/">FisioAccess</a>
     </nav>
-    <a class="boton wa" data-wa="Hola, quiero conocer LabSim." href="#contacto"><svg><use href="#i-wa"/></svg>Conversemos</a>
+    <a class="boton claro ingresar" href="https://tmeduca.org/labsim/backend/public/admin/login.php">Ingresar</a>
   </div>
 </header>
 
@@ -671,7 +670,7 @@ dialog.lupa button{position:fixed;top:16px;right:20px;width:44px;height:44px;bor
 <script>
 // Número de WhatsApp con código de país, solo dígitos (ej. "56912345678").
 // Vacío: los botones de WhatsApp no se muestran.
-const WHATSAPP = "";
+const WHATSAPP = "56979929146";
 
 document.querySelectorAll("[data-wa]").forEach(a => {
   if (!WHATSAPP) { a.hidden = true; return; }
