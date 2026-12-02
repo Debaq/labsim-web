@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LabSim — Laboratorios de simulación para carreras de la salud</title>
-<meta name="description" content="LabSim reúne laboratorios de simulación para carreras de la salud: LabSim ORL, el centro clínico simulado de audiología, electrofisiología, rinología y sueño; FisioAccess para fisiología, y Labyrinthus 3D para el oído interno.">
+<meta name="description" content="LabSim reúne laboratorios de simulación para carreras de la salud: LabSim ORL, el centro clínico simulado de audiología, electrofisiología, rinología y sueño; FisioAccess para fisiología; Labyrinthus 3D para el oído interno, y trainHIT para el vHIT.">
 <link rel="canonical" href="https://labsim.tecmedhub.org/">
 <meta property="og:site_name" content="LabSim">
 <meta property="og:locale" content="es_CL">
 <meta property="og:type" content="website">
 <meta property="og:title" content="LabSim — Laboratorios de simulación">
-<meta property="og:description" content="Simulación clínica de otorrinolaringología, fisiología medida en el propio cuerpo y el oído interno en 3D, con seguimiento docente.">
+<meta property="og:description" content="Simulación clínica de otorrinolaringología, fisiología medida en el propio cuerpo, el oído interno en 3D y el vHIT, con seguimiento docente.">
 <meta property="og:url" content="https://labsim.tecmedhub.org/">
 <meta property="og:image" content="https://labsim.tecmedhub.org/img/og-labsim.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="LabSim, laboratorios de simulación: LabSim ORL, FisioAccess y Labyrinthus 3D.">
+<meta property="og:image:alt" content="LabSim, laboratorios de simulación: LabSim ORL, FisioAccess, Labyrinthus 3D y trainHIT.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="LabSim — Laboratorios de simulación">
-<meta name="twitter:description" content="Simulación clínica de otorrinolaringología, fisiología medida en el propio cuerpo y el oído interno en 3D, con seguimiento docente.">
+<meta name="twitter:description" content="Simulación clínica de otorrinolaringología, fisiología medida en el propio cuerpo, el oído interno en 3D y el vHIT, con seguimiento docente.">
 <meta name="twitter:image" content="https://labsim.tecmedhub.org/img/og-labsim.jpg">
 <meta name="theme-color" content="#5D1049">
 <link rel="icon" href="img/icono_app.png">
@@ -101,7 +101,7 @@ nav.menu+.ingresar{margin-left:0}
 .chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--borde);font-weight:600;font-size:.86rem;color:var(--texto-2)}
 
 /* Laboratorios */
-.labs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.labs{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .lab{display:flex;flex-direction:column;background:#fff;border:1px solid var(--borde);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--texto);transition:border-color .15s,transform .15s,box-shadow .15s}
 .lab:hover{border-color:var(--acento-2);transform:translateY(-3px);box-shadow:var(--sombra)}
 .lab:focus-visible{outline:3px solid var(--acento-2);outline-offset:3px}
@@ -115,7 +115,6 @@ nav.menu+.ingresar{margin-left:0}
 .lab .chip{font-size:.8rem;padding:4px 10px;background:var(--fondo)}
 .lab .ir{margin-top:auto;padding-top:8px;font-weight:700;color:var(--acento)}
 .lab:hover .ir{color:var(--acento-2)}
-@media (max-width:980px){.labs{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.labs{grid-template-columns:1fr}}
 
 /* Tarjetas */
@@ -190,7 +189,7 @@ footer a{color:#fff}
       <div>
         <div class="antetitulo">Para carreras de la salud</div>
         <h1>LabSim, <em>laboratorios de simulación.</em></h1>
-        <p class="bajada">Un centro clínico simulado de otorrinolaringología, un laboratorio de fisiología que mide el propio cuerpo y el oído interno en 3D. Cada uno con lo que el docente necesita para seguir la práctica de su curso.</p>
+        <p class="bajada">Un centro clínico simulado de otorrinolaringología, un laboratorio de fisiología que mide el propio cuerpo, el oído interno en 3D y el vHIT con la cámara del computador. Cada uno con lo que el docente necesita para seguir la práctica de su curso.</p>
         <div class="acciones">
           <a class="boton primario" href="#laboratorios">Ver los laboratorios</a>
           <a class="boton wa" data-wa="Hola, quiero conocer los laboratorios de LabSim." href="#contacto"><svg><use href="#i-wa"/></svg>Conversemos</a>
@@ -204,7 +203,7 @@ footer a{color:#fff}
     </div>
     <div class="franja">
       <span>Desarrollado en la <b>Universidad Austral de Chile</b>, sede Puerto Montt · TecMedHub</span>
-      <span class="chip">Otorrinolaringología</span><span class="chip">Fisiología</span><span class="chip">Oído interno</span>
+      <span class="chip">Otorrinolaringología</span><span class="chip">Fisiología</span><span class="chip">Oído interno</span><span class="chip">Vestibular</span>
     </div>
   </div>
 </section>
@@ -213,7 +212,7 @@ footer a{color:#fff}
   <div class="envoltura">
     <div class="cabeza-seccion">
       <div class="antetitulo">Laboratorios</div>
-      <h2>Tres laboratorios, cada uno para su práctica.</h2>
+      <h2>Cuatro laboratorios, cada uno para su práctica.</h2>
       <p class="bajada">La carrera usa los que necesita. Cada uno tiene su propia página con lo que hace, cómo se ve y cómo se usa en clases.</p>
     </div>
     <div class="labs">
@@ -245,6 +244,16 @@ footer a{color:#fff}
           <p>El oído interno en 3D: los canales y los otolitos, la cóclea y la vía auditiva, el control postural y dónde van los electrodos de cada prueba. Se tocan, se giran y se enferman para ver qué pasa. En el navegador, sin instalar nada.</p>
           <div class="chips"><span class="chip">Navegador</span><span class="chip">Celular</span><span class="chip">Español e inglés</span></div>
           <span class="ir">Abrir Labyrinthus 3D ↗</span>
+        </div>
+      </a>
+      <a class="lab" href="https://tecmedhub.org/trainhit/">
+        <div class="foto"><img src="img/trainhit.webp" width="1600" height="1000" alt="trainHIT: impulsos cefálicos de un paciente simulado con neuritis vestibular izquierda, ganancia 1,00 a la derecha y 0,49 a la izquierda." loading="lazy"></div>
+        <div class="cuerpo">
+          <div class="antetitulo">Reflejo vestíbulo-ocular · vHIT</div>
+          <h3>trainHIT</h3>
+          <p>El vHIT con la cámara del computador: sigue la cabeza y los ojos, calcula la ganancia de cada impulso y muestra cada paso del cálculo. Con pacientes simulados para practicar. Es para aprender, no para evaluar pacientes.</p>
+          <div class="chips"><span class="chip">Navegador</span><span class="chip">Cámara web</span><span class="chip">Celular</span></div>
+          <span class="ir">Abrir trainHIT ↗</span>
         </div>
       </a>
     </div>
@@ -309,7 +318,7 @@ footer a{color:#fff}
     <div>
       <div style="font-family:Fraunces,serif;font-size:1.3rem;color:#fff;margin-bottom:6px">LabSim · Laboratorios de simulación</div>
       <div>Nicolás Baier Quezada · Universidad Austral de Chile, sede Puerto Montt</div>
-      <div style="margin-top:6px"><a href="orl/">LabSim ORL</a> · <a href="fisioaccess/">FisioAccess</a> · <a href="https://tecmedhub.org/labyrinthus3d/">Labyrinthus 3D</a> · <a href="orl/conoce/">Manuales</a> · <a href="https://tecmedhub.org/">TecMedHub</a></div>
+      <div style="margin-top:6px"><a href="orl/">LabSim ORL</a> · <a href="fisioaccess/">FisioAccess</a> · <a href="https://tecmedhub.org/labyrinthus3d/">Labyrinthus 3D</a> · <a href="https://tecmedhub.org/trainhit/">trainHIT</a> · <a href="orl/conoce/">Manuales</a> · <a href="https://tecmedhub.org/">TecMedHub</a></div>
       <div class="mencion">Etapa FisioAccess financiada por la Agencia Nacional de Investigación y Desarrollo, ANID / Concurso VIU 2026 (VIU26P0185).</div>
     </div>
     <div class="logos"><img src="img/uach-blanco.png" alt="Universidad Austral de Chile"><img src="img/tecmedhub-blanco.png" alt="TecMedHub"><img class="anid" src="img/anid-blanco.png" alt="Ministerio de Ciencia · ANID"></div>
