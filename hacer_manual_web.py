@@ -119,7 +119,7 @@ def armar(cual: str) -> None:
         boton_pdf = f'<a class="boton" href="labsim-manual-{cual}.pdf" download>Descargar PDF · {mb:.0f} MB</a>'
 
     pagina = PLANTILLA.format(
-        titulo=html.escape(TITULOS[cual]), titulo_md=titulo, bajada=bajada,
+        titulo=html.escape(TITULOS[cual]), titulo_md=titulo, bajada=bajada, cual=cual,
         autores=" · ".join(autores), casa=casa, aviso=aviso, toc="".join(toc), cuerpo=resto,
         boton_pdf=boton_pdf, otro=OTRO[cual], otro_titulo=TITULOS[OTRO[cual]].replace("Manual", "manual"))
     (salida / "index.html").write_text(pagina, encoding="utf-8")
@@ -132,8 +132,23 @@ PLANTILLA = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{titulo} — LabSim</title>
+<title>{titulo} — LabSim ORL</title>
 <meta name="description" content="{bajada}">
+<link rel="canonical" href="https://labsim.tecmedhub.org/orl/manual/{cual}/">
+<meta property="og:site_name" content="LabSim">
+<meta property="og:locale" content="es_CL">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{titulo} — LabSim ORL">
+<meta property="og:description" content="{bajada}">
+<meta property="og:url" content="https://labsim.tecmedhub.org/orl/manual/{cual}/">
+<meta property="og:image" content="https://labsim.tecmedhub.org/img/og-orl.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LabSim ORL: el emisor otoacústico del simulador clínico.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{titulo} — LabSim ORL">
+<meta name="twitter:description" content="{bajada}">
+<meta name="twitter:image" content="https://labsim.tecmedhub.org/img/og-orl.jpg">
 <meta name="theme-color" content="#5D1049">
 <link rel="icon" href="../../../img/icono_app.png">
 <link rel="stylesheet" href="../manual.css">
