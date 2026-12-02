@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Versión web de los manuales de LabSim, para labsim.tecmedhub.org/manual/.
+"""Versión web de los manuales de LabSim, para labsim.tecmedhub.org/orl/manual/.
 
     /usr/bin/python hacer_manual_web.py estudiante|docente [...]
 
 Lee docs/manual/manual-<cual>.md del repo de la app (el mismo markdown del
 PDF; por defecto ../LabSim, o el que diga LABSIM_REPO) y escribe
-sitio/manual/<cual>/index.html con índice lateral y buscador, las
+sitio/orl/manual/<cual>/index.html con índice lateral y buscador, las
 capturas pasadas a WebP en img/ y el PDF al lado si ya está armado
 (docs/manual/hacer_pdf.py). Necesita `markdown` y `pillow`.
 """
@@ -35,7 +35,7 @@ def slug(texto: str) -> str:
 
 def armar(cual: str) -> None:
     md = (MANUAL / f"manual-{cual}.md").read_text(encoding="utf-8")
-    salida = SITIO / "manual" / cual
+    salida = SITIO / "orl" / "manual" / cual
     if salida.exists():
         shutil.rmtree(salida)
     (salida / "img").mkdir(parents=True)
@@ -135,12 +135,12 @@ PLANTILLA = """<!doctype html>
 <title>{titulo} — LabSim</title>
 <meta name="description" content="{bajada}">
 <meta name="theme-color" content="#5D1049">
-<link rel="icon" href="../../img/icono_app.png">
+<link rel="icon" href="../../../img/icono_app.png">
 <link rel="stylesheet" href="../manual.css">
 </head>
 <body>
 <header class="barra">
-  <a class="marca" href="../../"><img src="../../img/icono_app.png" alt="">LabSim</a>
+  <a class="marca" href="../../"><img src="../../../img/icono_app.png" alt="">LabSim ORL</a>
   <span class="cual">{titulo}</span>
   <button class="menu-movil" type="button" aria-expanded="false" aria-controls="indice">Índice</button>
   {boton_pdf}
